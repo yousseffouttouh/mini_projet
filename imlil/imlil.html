@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itinéraires de Trek à Imlil</title>
+    <link rel="stylesheet" href="imlil.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="top-nav">
+        <a href="#" class="btn-home">&#8592; Accueil</a>
+        
+        <div class="hamburger" onclick="toggleMenu()">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <nav class="main-menu">
+            <a href="#home">Accueil</a>
+            <a href="#treks">Nos Treks</a>
+            <a href="#experiences">Expériences</a>
+            <a href="#about">À propos</a>
+        </nav>
+    </div>
+
+    <div class="imlil-hero" id="home">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Imlil : Cœur du Haut Atlas</h1>
+                <p>
+                    Imlil est un petit village amazigh situé dans les montagnes du Haut Atlas. 
+                    Ses habitants parlent tamazight et conservent de fortes valeurs traditionnelles. 
+                    L'hospitalité est centrale, et les visiteurs sont accueillis avec du thé à la menthe.
+                </p>
+                <p>
+                    La vie est simple, façonnée par l'agriculture et la nature montagnarde. 
+                    Les maisons sont construites en pierre et en bois, se fondant dans le paysage. 
+                    Les musiques et danses locales comme l'Ahidous rassemblent les gens.
+                </p>
+                <p>
+                    Les femmes tissent des tapis colorés selon des techniques anciennes. 
+                    Les plats traditionnels comme le tajine et le couscous d'orge sont courants. 
+                    Le tourisme apporte de nouvelles opportunités tout en respectant les traditions. 
+                    <strong>Imlil reste un fier symbole de la culture amazighe et de la vie en montagne.</strong>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <section class="treks-container" id="treks">
+        
+        <div class="trek-item">
+            <div class="trek-row">
+                <div class="trek-text">
+                    <h3>TREK DE 2 JOURS D'IMLIL À OUIRGANE</h3>
+                    <p>Voyagez d'Imlil à Ouirgane et découvrez la diversité des paysages et la richesse culturelle.</p>
+                    <button class="btn-details" onclick="toggleDetails('details-1')">Voir l'itinéraire détaillé &#9660;</button>
+                </div>
+                <div class="trek-image">
+                    <img src="istockphoto-2161710976-612x612.jpg" alt="Trek Imlil">
+                </div>
+            </div>
+
+            <div id="details-1" class="trek-details">
+                <h4>Itinéraire Détaillé</h4>
+                <p><strong>JOUR 1 : IMLIL (1 780M) AU COL DE TIZI N'MZIK (2 489M) À TIZI OUSSEM (1 900M)</strong><br>
+                Votre aventure commence à 9h00 avec une prise en charge à votre hébergement à Marrakech. À votre arrivée à Imlil, vous rencontrerez votre guide expérimenté et votre muletier qui vous aideront à charger vos bagages sur les mules. Pendant que votre cuisinier prépare un délicieux déjeuner pique-nique, vous commencerez votre marche vers l'ouest en direction du col de Tizi n'Mzik (2 489 m). La montée régulière vous récompense par des vues panoramiques à couper le souffle : la vallée d'Imlil s'étend derrière vous tandis que la luxuriante vallée d'Azzadene se dévoile devant.</p>
+                <p>Après avoir atteint le col, vous traverserez vers les magnifiques cascades d'Irhoulidene, qui coulent toute l'année dans la vallée d'Azzadene. Dans l'après-midi, vous descendrez vers le charmant village berbère de Tizi Oussem (1 900 m). Gardez l'œil ouvert pendant votre descente pour apercevoir les chèvres de montagne agiles grimpant aux genévriers pour se nourrir de baies. Votre première journée se termine par une nuit dans un gîte de montagne traditionnel, où vous découvrirez l'authentique hospitalité berbère.</p>
+                <p><em>Temps de marche : Environ 5-6 heures (649m de montée & 749m de descente)</em></p>
+                
+                <div class="itinerary-gallery">
+                    <div class="gallery-item"><img src="istockphoto-2196269203-1024x1024.jpg" alt="Cascades"><div class="gallery-caption">Cascades d'Irhoulidene</div></div>
+                    <div class="gallery-item"><img src="istockphoto-2192066918-1024x1024.jpg" alt="Mules"><div class="gallery-caption">Randonnée avec Mules</div></div>
+                    <div class="gallery-item"><img src="istockphoto-2186044178-1024x1024.jpg" alt="Gite"><div class="gallery-caption">Gîte Berbère Traditionnel</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="trek-item">
+            <div class="trek-row reverse">
+                <div class="trek-text">
+                    <h3>3 JOURS VILLAGES BERBÈRES</h3>
+                    <p>Cet itinéraire offre un mélange de rencontres culturelles et de randonnées panoramiques.</p>
+                    <button class="btn-details" onclick="toggleDetails('details-2')">Voir l'itinéraire détaillé &#9660;</button>
+                </div>
+                <div class="trek-image">
+                    <img src="istockphoto-1284198850-612x612.jpg" alt="Villages Berbères">
+                </div>
+            </div>
+
+            <div id="details-2" class="trek-details">
+                <h4>Itinéraire : Ouirgane & Azzaden</h4>
+                <p><strong>Jour Un : Ouirgane – Tassa Ouirgane – Azerfsanne – Azzaden</strong><br>
+                Le voyage commence à Ouirgane, où vous rencontrez votre guide et vos muletiers. Le trek débute vers le village de Tarourte, en direction du parc national de Tassa Ouirgane. Le sentier serpente à travers des forêts de genévriers, menant à un lieu de pique-nique près d'Azerfsanne. Après le déjeuner, vous montez les pentes, passant par des hameaux berbères pour atteindre le village de Tizian, situé à 1600 mètres. La journée se termine par une montée difficile vers le village d'Id Aissa, mettant en valeur la beauté sauvage de la région.</p>
+                <p><strong>Jour Deux : Ait Aissa - Tizi Mzik - Imlil</strong><br>
+                La deuxième journée implique une montée importante hors de la vallée d'Azzadene. Partant d'Ait Aissa, le trek monte vers le village de Tizi Oussem, suivi d'une randonnée jusqu'au col de Tizi Mzik, s'élevant à 2489 mètres. Ce segment offre des vues spectaculaires sur la vallée et les sommets environnants. La descente vous mène ensuite à Imlil, marquant la fin du trek.</p>
+
+                <div class="itinerary-gallery">
+                    <div class="gallery-item"><img src="istockphoto-2177734009-1024x1024.jpg" alt="Thé"><div class="gallery-caption">Hospitalité Berbère</div></div>
+                    <div class="gallery-item"><img src="istockphoto-2161710976-612x612.jpg" alt="Vue"><div class="gallery-caption">Vues de Tizi Mzik</div></div>
+                    <div class="gallery-item"><img src="istockphoto-1457615680-1024x1024.jpg" alt="Village"><div class="gallery-caption">Village d'Ait Aissa</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="trek-item">
+            <div class="trek-row">
+                <div class="trek-text">
+                    <h3>4 JOURS VALLÉE HEUREUSE</h3>
+                    <p>Voyage de Marrakech au charme rustique de Tinzert via Imi Oughlad.</p>
+                    <button class="btn-details" onclick="toggleDetails('details-3')">Voir l'itinéraire détaillé &#9660;</button>
+                </div>
+                <div class="trek-image">
+                    <img src="istockphoto-1417597912-612x612.jpg" alt="Vallée Heureuse">
+                </div>
+            </div>
+
+            <div id="details-3" class="trek-details">
+                <h4>Itinéraire : Marrakech à Tinzert</h4>
+                <p><strong>Jour 1 : Voyage de Marrakech à Tinzert via Imi Oughlad</strong><br>
+                Embarquez pour une aventure commençant par la route panoramique vers Imlil, en s'arrêtant à Imi Oughlad pour rencontrer votre guide berbère local. La journée est consacrée à une marche d'acclimatation douce à travers le magnifique parc national d'Ouirgane. Terminez votre journée par un séjour confortable dans un gîte traditionnel à Tinzert.</p>
+                <p><strong>Jour 2 : De Tinzert à la majestueuse vallée d'Azzaden</strong><br>
+                Levez-vous avec le soleil et aventurez-vous de Tinzert au cœur de la magnifique vallée d'Azzaden. Témoignez de la splendeur de ce paysage où un ruisseau de montagne vibrant serpente à travers des noyeraies verdoyantes. Votre journée se termine dans l'étreinte accueillante d'un gîte de village à Ait Aissa.</p>
+                <p><strong>Jour 3 : Montée d'Ait Aissa à Tizi n Mzik et Descente</strong><br>
+                La dernière étape de votre trek est une montée remarquable de la vallée d'Azzadene vers le village de Tizi Oussem, suivie d'une montée au col de Tizi n Mzik (2489m). Savourez les vues panoramiques avant de descendre à Imlil. Durée de marche : Environ 4-5 heures.</p>
+
+                <div class="itinerary-gallery">
+                    <div class="gallery-item"><img src="istockphoto-1436181596-2048x2048.jpg" alt="Nature"><div class="gallery-caption">Noyeraies</div></div>
+                    <div class="gallery-item"><img src="istockphoto-1417597912-612x612.jpg" alt="Rivière"><div class="gallery-caption">Ruisseau d'Azzaden</div></div>
+                    <div class="gallery-item"><img src="istockphoto-1415562839-1024x1024.jpg" alt="Randonnée"><div class="gallery-caption">Randonnée au Col</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="experiences-section" id="experiences">
+        <div class="exp-header">
+            <div class="exp-title">
+                <h2>Imlil : expériences incontournables</h2>
+                <p>Réservez ces expériences pour approfondir votre découverte d'Imlil.</p>
+            </div>
+        </div>
+
+        <div class="exp-grid">
+            <div class="exp-card">
+                <div class="exp-image-container"><img src="1.jpg" alt=""></div>
+                <div class="exp-content"><h3>Marrakech : Visite d'une journée</h3><div class="exp-rating"></div></div>
+            </div>
+            <div class="exp-card">
+                <div class="exp-image-container"><video src="istockphoto-2214826375-640_adpp_is.mp4" controls></video></div>
+                <div class="exp-content"><h3>Montagnes de l'Atlas</h3><div class="exp-rating"></div></div>
+            </div>
+            <div class="exp-card">
+                <div class="exp-image-container"><img src="2.jpg" alt="Exp 3"></div>
+                <div class="exp-content"><h3>Villages berbères</h3><div class="exp-rating"></div></div>
+            </div>
+            <div class="exp-card">
+                <div class="exp-image-container"><video src="240_F_415816032_eajOnqvwQx2RYFzN5CidMO4sAH5oCkog_ST.mp4"></video></div>
+                <div class="exp-content"><h3>Vallée d'Imlil</h3><div class="exp-rating"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section-bottom">
+        <div class="booking-widget-container">
+            <h3>Prêt pour l'aventure ?</h3>
+            <p style="text-align:center; margin-bottom:20px; color:#666;">Réservez votre trek ou vérifiez la disponibilité dès maintenant.</p>
+            <form action="#" class="booking-form">
+                <div class="booking-grid">
+                    <div class="booking-input-group">
+                        <label>Arrivée</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="booking-input-group">
+                        <label>Départ</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="booking-input-group">
+                        <label>Voyageurs</label>
+                        <select>
+                            <option value="1">1 Personne</option>
+                            <option value="2" selected>2 Personnes</option>
+                            <option value="3">3 Personnes</option>
+                            <option value="4">4+ Personnes</option>
+                            <option value="group">Groupe</option>
+                        </select>
+                    </div>
+                    <div class="booking-btn-group">
+                        <button type="submit">VÉRIFIER DISPO</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+    <footer class="dark-footer" id="about">
+        <div class="footer-container">
+            
+            <div class="footer-top-header">
+                <div class="footer-logo-circle">
+                    <img src="logo.jpg" alt="Logo">
+                </div>
+                <div class="footer-top-text">
+                    <h3>IMLIL – PORTE DE L'ATLAS</h3>
+                    <p>Imlil est un village paisible du Haut Atlas, point de départ pour l'ascension du Toubkal.</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-columns">
+                
+                <div class="footer-col">
+                    <h4>A PROPOS</h4>
+                    <p>Découvrez la beauté authentique des montagnes de l'Atlas. Nous organisons les meilleures excursions et treks pour une expérience inoubliable.</p>
+                    <p>&copy; 2025 - Imlil Treks & Experiences</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>PLAN DU SITE</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#treks">Nos Treks</a></li>
+                        <li><a href="#experiences">Expériences</a></li>
+                        <li><a href="#">Notre équipe</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>NOS EXCURSIONS</h4>
+                    <ul>
+                        <li><a href="#">Toubkal Trekking</a></li>
+                        <li><a href="#">Vallée d'Imlil</a></li>
+                        <li><a href="#">Désert d'Agafay</a></li>
+                        <li><a href="#">Villages Berbères</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>CONTACT & INFO</h4>
+                    
+                    <div class="contact-info-item">
+                        <span class="contact-icon">&#128222;</span>
+                        <span>+212 6 00 00 00 00</span>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <span class="contact-icon">&#9993;</span> 
+                        <span>contact@imlil-treks.com</span>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <span class="contact-icon">&#128205;</span> 
+                        <div>
+                            <span>17km d'Asni, 67km Marrakech</span>
+                            <a href="https://goo.gl/maps/xyz" target="_blank" class="google-maps-link">Voir sur Google Maps</a>
+                        </div>
+                    </div>
+
+                    <a href="mailto:contact@imlil-treks.com" class="btn-contact-red">NOUS CONTACTER</a>
+                    
+                    <a href="https://wa.me/21260000000" class="btn-wa-green" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="20" height="20" alt="WA">
+                        WhatsApp
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // SCRIPT : DÉTAILS ITINÉRAIRE
+        function toggleDetails(id) {
+            var element = document.getElementById(id);
+            if (element.style.display === "block") {
+                element.style.display = "none";
+            } else {
+                element.style.display = "block";
+            }
+        }
+
+        // SCRIPT : MENU HAMBURGER (MOBILE)
+        function toggleMenu() {
+            var menu = document.querySelector('.main-menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>
